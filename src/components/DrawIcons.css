@@ -1,0 +1,100 @@
+.draw-icons {
+    background-color: #000;
+    gap: 40px;
+}
+
+.draw-icons svg path {
+    stroke-width: 10;
+    fill: transparent
+}
+
+.draw-icons svg.moon path {
+    stroke: yellow;
+    stroke-dasharray: 1545;
+    stroke-dashoffset: 0;
+}
+
+.draw-icons svg.star path {
+    stroke-dasharray: 1775;
+    stroke-dashoffset: 0;
+    stroke: rgb(0, 255, 106);
+}
+
+.draw-icons svg.heart path {
+    stroke-dasharray: 1575;
+    stroke-dashoffset: 0;
+    stroke: rgb(0, 255, 242);
+}
+
+@keyframes moon {
+    0% {
+        stroke-dashoffset: 0;
+    }
+
+    50% {
+        stroke-dashoffset: 1545;
+    }
+
+    80% {
+        stroke-dashoffset: 3090;
+        fill: transparent;
+    }
+
+    100% {
+        stroke-dashoffset: 3090;
+        fill: yellow;
+    }
+
+}
+
+@keyframes star {
+    0% {
+        stroke-dashoffset: 0;
+    }
+
+    50% {
+        stroke-dashoffset: 1775;
+    }
+
+    80% {
+        stroke-dashoffset: 3550;
+        fill: transparent;
+    }
+
+    100% {
+        stroke-dashoffset: 3550;
+        fill: rgb(0, 255, 106);
+    }
+}
+
+@keyframes heart {
+    0% {
+        stroke-dashoffset: 0;
+    }
+
+    50% {
+        stroke-dashoffset: 1575;
+    }
+
+    80% {
+        stroke-dashoffset: 3150;
+        fill: transparent;
+    }
+
+    100% {
+        stroke-dashoffset: 3150;
+        fill: rgb(0, 255, 242);
+    }
+}
+
+.draw-icons svg.moon:hover path {
+    animation: moon 3s 1 ease-in-out forwards;
+}
+
+.draw-icons svg.star:hover path {
+    animation: star 3s 1 ease-in-out forwards;
+}
+
+.draw-icons svg.heart:hover path {
+    animation: heart 3s 1 ease-in-out forwards;
+}
